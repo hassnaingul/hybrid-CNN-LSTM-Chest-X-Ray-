@@ -1,3 +1,8 @@
-Decision threshold: 0.770000
+
+Optimized hybrid cnn lstm config
+ · TXT
+Selected checkpoint: /kaggle/working/cnn_lstm_outputs/hybrid_cnn_lstm_finetuned_best.keras
+Decision threshold: 0.775000
 Class weights enabled: False
 Image size: (224, 224)
+ 
