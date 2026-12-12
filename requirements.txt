@@ -1,0 +1,9 @@
+# Pinned to the versions used for the verified build.
+# TensorFlow 2.21.0 matches the Kaggle notebook that produced optimized_hybrid_cnn_lstm.keras,
+# so the saved Keras file loads with the same serialization format.
+# tensorflow-cpu is used instead of tensorflow: the app runs inference only, and the CPU build is much smaller.
+# Wheels exist for Python 3.12 and 3.13 (Linux x86_64, which is what Streamlit Community Cloud runs).
+streamlit==1.68.0
+tensorflow-cpu==2.21.0
+numpy==2.5.5
+pillow==13.0.0
